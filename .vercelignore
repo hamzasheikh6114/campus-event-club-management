@@ -1,0 +1,14 @@
+# Exclude non-frontend directories from Vercel deployment uploads
+backend/
+database/
+docs/
+run_project.bat
+*.docx
+*.pdf
+*.bat
+README.md
+.git/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
